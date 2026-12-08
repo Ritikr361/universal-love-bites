@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* Brand: logo ka maroon (wine) + gold, krem background. */
+@theme {
+  --color-ivory: #fbf6ef;
+  --color-porcelain: #f4ebdf;
+  --color-wine: #6e1a2c;
+  --color-wine-deep: #440e1b;
+  --color-gold: #c8a15a;
+  --color-gold-light: #e2c487;
+  --color-gold-deep: #9c7535;
+  --color-blush: #ecd3d0;
+  --color-ink: #2a1418;
+  --color-muted: #6b5458;
+  --color-line: #e7dacb;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jost), "Segoe UI", system-ui, sans-serif;
+  --font-hand: var(--font-script), "Brush Script MT", cursive;
+}
+
+@layer base {
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { background: var(--color-ivory); color: var(--color-ink); font-family: var(--font-sans); font-size: 16.5px; line-height: 1.6; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .display { font-family: var(--font-display); font-weight: 500; line-height: 1.06; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.6rem; font-weight: 600; }
+p { text-wrap: pretty; }
+img { max-width: 100%; display: block; }
+* { min-width: 0; }
+
+}
+
+@layer components {
+.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: max(5vw, 18px); }
+.band { padding-block: clamp(56px, 8vw, 112px); }
+.lead { font-size: 1.15rem; color: var(--color-muted); max-width: 56ch; }
+.kicker { font-family: var(--font-display); font-style: italic; font-size: 1.35rem; color: var(--color-gold); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: 0 1.5rem; border-radius: 999px; font-weight: 500; font-size: .98rem; white-space: nowrap; transition: background .25s, color .25s, border-color .25s, transform .25s; }
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+.btn-wine { background: var(--color-wine); color: var(--color-ivory); }
+.btn-wine:hover { background: var(--color-wine-deep); }
+.btn-gold { background: var(--color-gold); color: var(--color-wine-deep); }
+.btn-gold:hover { background: var(--color-gold-light); }
+.btn-line { border: 1px solid currentColor; }
+.btn-line:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
+
+.photo { position: relative; overflow: hidden; border-radius: 6px; background: var(--color-porcelain); }
+.photo > img, .photo > svg { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+a:hover .photo > img, a:hover .photo > svg { transform: scale(1.03); }
+
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 500; font-size: .95rem; }
+.field input, .field select, .field textarea { font: inherit; font-size: 16px; min-height: 48px; padding: 10px 14px; border: 1px solid var(--color-line); border-radius: 10px; background: #fff; color: var(--color-ink); width: 100%; }
+.field textarea { min-height: 110px; resize: vertical; }
+.chip { min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--color-line); background: #fff; font-size: .95rem; white-space: nowrap; }
+.chip[aria-pressed="true"] { background: var(--color-wine); border-color: var(--color-wine); color: var(--color-ivory); }
+
+}
+
+.rise { animation: rise .7s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } .photo > img, .photo > svg { transition: none; } }
+
+/* ---- Signature touches ---- */
+.script { font-family: var(--font-hand); font-weight: 400; line-height: 1; }
+.grain { position: relative; isolation: isolate; }
+.grain::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .18; mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.glow { background: radial-gradient(ellipse 60% 70% at 75% 45%, rgba(200,161,90,.22), transparent 70%), radial-gradient(ellipse 50% 60% at 10% 100%, rgba(110,26,44,.9), transparent 70%), var(--color-wine-deep); }
+.polaroid { background: #fffdf8; padding: 8px 8px 30px; border-radius: 4px; box-shadow: 0 22px 40px -18px rgba(20,4,8,.6); }
+.polaroid > div { overflow: hidden; border-radius: 2px; }
+.lift { transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s; }
+.lift:hover { transform: translateY(-6px); }
+.marquee { display: flex; width: max-content; animation: slide 38s linear infinite; }
+@keyframes slide { to { transform: translateX(-50%); } }
+.spin { animation: spin 26s linear infinite; transform-origin: center; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.tile-cap { background: linear-gradient(to top, rgba(42,10,18,.85), rgba(42,10,18,.25) 55%, transparent); }
+.frame-gold { position: relative; }
+.frame-gold::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; border: 1px solid var(--color-gold); border-radius: inherit; z-index: 0; }
+.frame-gold > * { position: relative; z-index: 1; }
+.snap-row { scroll-snap-type: x mandatory; scrollbar-width: none; }
+.snap-row > * { scroll-snap-align: start; }
+@media (prefers-reduced-motion: reduce) { .marquee, .spin { animation: none; } .lift:hover { transform: none; } }
+
+/* logo draw + piped-bead scallop edges */
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s .3s ease forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.pop { opacity: 0; animation: pop .7s 2.1s ease forwards; }
+@keyframes pop { to { opacity: 1; } }
+.beads { height: 16px; background: radial-gradient(circle at 50% 100%, var(--bead) 9px, transparent 9.5px) 0 0 / 22px 16px repeat-x; margin-top: -16px; position: relative; z-index: 2; }
+.beads-down { height: 16px; background: radial-gradient(circle at 50% 0, var(--bead) 9px, transparent 9.5px) 0 0 / 22px 16px repeat-x; margin-bottom: -16px; position: relative; z-index: 2; }
+@media (prefers-reduced-motion: reduce) { .draw { stroke-dashoffset: 0; animation: none; } .pop { opacity: 1; animation: none; } }
