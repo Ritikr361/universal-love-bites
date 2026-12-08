@@ -1,0 +1,24 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0lfm37_qna5_0.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[97367,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"bg-porcelain border-b border-line","children":["$","div",null,{"className":"wrap py-12 md:py-16 grid gap-4","children":["$undefined",["$","h1",null,{"className":"!text-[clamp(2.4rem,5vw,3.8rem)] max-w-[20ch]","children":"Privacy"}],"$undefined"]}]}],["$","section",null,{"className":"band","children":["$","div",null,{"className":"wrap grid gap-4 max-w-[70ch]","children":[["$","p",null,{"children":"This website does not store the details you type into the enquiry form. When you submit it, your details are put into a message that you send yourself on WhatsApp or Instagram."}],["$","p",null,{"children":"We use what you send only to plan and deliver your order, and we do not share it with anyone else."}],["$","p",null,{"children":["If you would like us to delete your messages or order details, message ","Universal Love Bites"," on Instagram @","universallovebites","."]}]]}]}]],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"privacy","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#6E1A2C"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy | Universal Love Bites"}],["$","meta","1",{"name":"description","content":"Handmade, 100% eggless cakes in Jhabua: bento cakes, birthday and theme cakes, red velvet, mava and custom designs. Pre-order 24–48 hours ahead."}],["$","link","2",{"rel":"canonical","href":"https://universallovebites.com/privacy/"}],["$","meta","3",{"property":"og:title","content":"Universal Love Bites: A Taste of Infinity"}],["$","meta","4",{"property":"og:description","content":"Handmade, 100% eggless cakes in Jhabua: bento cakes, birthday and theme cakes, red velvet, mava and custom designs. Pre-order 24–48 hours ahead."}],["$","meta","5",{"property":"og:site_name","content":"Universal Love Bites"}],["$","meta","6",{"property":"og:locale","content":"en_IN"}],["$","meta","7",{"property":"og:image","content":"https://universallovebites.com/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Universal Love Bites: A Taste of Infinity"}],["$","meta","13",{"name":"twitter:description","content":"Handmade, 100% eggless cakes in Jhabua: bento cakes, birthday and theme cakes, red velvet, mava and custom designs. Pre-order 24–48 hours ahead."}],["$","meta","14",{"name":"twitter:image","content":"https://universallovebites.com/og.jpg"}],["$","meta","15",{"name":"twitter:image:width","content":"1200"}],["$","meta","16",{"name":"twitter:image:height","content":"630"}],["$","link","17",{"rel":"icon","href":"/icon.svg?icon.2kqlcw-a7k7z9.svg","sizes":"any","type":"image/svg+xml"}],["$","$L12","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"u":"$@14","b":"hn92KPmP-Do0Cmg3o0id7"}
+c:null
+14:true
+8:300
+8:C
+6:"$undefined"
+13:"$undefined"
+d:"$undefined"
