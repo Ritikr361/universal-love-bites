@@ -11,7 +11,7 @@ export const site = {
   instagram: "universallovebites",
   // Owner se number milte hi bharo, jaise "919876543210" (91 + 10 digit, bina + ke).
   // Khaali rehne par saare order button Instagram DM par jaate hain.
-  whatsapp: "919425685303",
+  whatsapp: "919424647013",
   preorder: "24–48 hours",
   eggless: true,
   // Owner bataye to bharo: delivery area, pickup, advance payment, FSSAI number.
