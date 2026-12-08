@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { Logo } from "./Logo";
 import { orderLink, orderChannel } from "@/lib/order";
@@ -19,7 +20,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur border-b border-line">
-      <div className="wrap flex items-center justify-between gap-4 h-[84px]">
+      <div className="wrap flex items-center justify-between gap-4 h-[68px] md:h-[84px]">
         <Link href="/" aria-label={`${site.name} home`} onClick={() => setOpen(false)}>
           <Logo />
         </Link>
@@ -40,22 +41,22 @@ export function Header() {
         </div>
       </div>
 
-      {open && (
-        <div className="fixed inset-0 z-50 bg-ivory flex flex-col rise" role="dialog" aria-modal="true" aria-label="Menu">
-          <div className="wrap flex items-center justify-between h-[84px] border-b border-line">
+      {open && createPortal(
+        <div className="fixed inset-0 z-[60] bg-ivory flex flex-col overflow-y-auto" role="dialog" aria-modal="true" aria-label="Menu">
+          <div className="wrap flex items-center justify-between h-[68px] md:h-[84px] border-b border-line">
             <Logo />
             <button className="grid place-items-center w-12 h-12 rounded-full hover:bg-porcelain" aria-label="Close menu" onClick={() => setOpen(false)}>
               <X />
             </button>
           </div>
           <nav className="wrap flex-1 flex flex-col gap-1 pt-6" aria-label="Mobile">
-            <Link href="/" onClick={() => setOpen(false)} className="display text-[2.2rem] py-2">Home</Link>
+            <Link href="/" onClick={() => setOpen(false)} className="display text-[2rem] py-2 border-b border-line/70">Home</Link>
             {nav.map((n) => (
-              <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="display text-[2.2rem] py-2">
+              <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="display text-[2rem] py-2 border-b border-line/70">
                 {n.label}
               </Link>
             ))}
-            <Link href="/contact/" onClick={() => setOpen(false)} className="display text-[2.2rem] py-2">Contact</Link>
+            <Link href="/contact/" onClick={() => setOpen(false)} className="display text-[2rem] py-2 border-b border-line/70">Contact</Link>
           </nav>
           <div className="wrap pb-8 grid gap-3">
             <a href={orderLink()} target="_blank" rel="noopener" className="btn btn-wine w-full">
@@ -65,7 +66,8 @@ export function Header() {
               @{site.instagram}
             </a>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </header>
   );

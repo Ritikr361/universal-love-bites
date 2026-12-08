@@ -83,11 +83,11 @@ export function CakeBuilder() {
 
   return (
     <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] items-start">
-      <div className="lg:sticky lg:top-24 grid gap-3">
-        <div className="relative rounded-t-full overflow-hidden aspect-[4/5] max-w-[440px] w-full mx-auto border border-gold/60 shadow-[0_30px_60px_-30px_rgba(68,14,27,.6)]">
+      <div className="sticky top-[68px] z-10 bg-ivory/95 backdrop-blur py-3 -mx-2 px-2 lg:top-24 lg:bg-transparent lg:backdrop-blur-none lg:py-0 grid gap-3">
+        <div className="relative rounded-t-full overflow-hidden aspect-[4/5] max-w-[170px] sm:max-w-[320px] lg:max-w-[440px] w-full mx-auto border border-gold/60 shadow-[0_30px_60px_-30px_rgba(68,14,27,.6)]">
           <CakeArt art={art} label={`Sketch: ${shape.label} ${col.label} cake with ${dec.label}`} text={s.text.slice(0, 22)} />
         </div>
-        <p className="text-center text-[.9rem] text-muted">A quick sketch. We finalise the real design with you on WhatsApp.</p>
+        <p className="hidden sm:block text-center text-[.9rem] text-muted">A quick sketch. We finalise the real design with you on WhatsApp.</p>
       </div>
 
       <div className="grid gap-7 bg-white/70 border border-line rounded-2xl p-6 sm:p-8">

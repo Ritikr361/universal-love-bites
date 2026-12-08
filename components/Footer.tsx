@@ -7,8 +7,8 @@ import { orderLink, orderChannel } from "@/lib/order";
 export function Footer() {
   return (
     <footer className="bg-wine-deep text-ivory/85">
-      <div className="wrap py-16 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
-        <div className="grid gap-4 content-start">
+      <div className="wrap py-12 md:py-16 grid grid-cols-2 gap-8 md:gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="grid gap-4 content-start col-span-2 md:col-span-1">
           <Logo light />
           <p className="display italic text-[1.4rem] text-gold-light">{site.tagline}</p>
           <p className="max-w-[40ch]">Handmade, 100% eggless cakes, cookies and more, baked to order in {site.city}.</p>
@@ -33,7 +33,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-ivory/15">
-        <div className="wrap py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-[.88rem] text-ivory/65">
+        <div className="wrap pt-6 pb-24 sm:pb-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-[.88rem] text-ivory/65">
           <span>© {new Date().getFullYear()} {site.name}. All rights reserved.</span>
           {site.fssai && <span>FSSAI Reg. No. {site.fssai}</span>}
           <Link href="/privacy/" className="hover:text-gold-light">Privacy</Link>

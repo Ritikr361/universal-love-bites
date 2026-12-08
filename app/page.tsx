@@ -122,8 +122,9 @@ export default function Home() {
             {categories.map((c, i) => {
               const first = byCategory(c.id)[0];
               const big = i === 0;
+              const lastWide = i === categories.length - 1 && (categories.length - 1) % 2 === 1;
               return (
-                <Link key={c.id} href={`/cakes/#${c.id}`} className={`group relative overflow-hidden rounded-md ${big ? "col-span-2 md:row-span-2 aspect-[4/3] md:aspect-auto" : "aspect-square md:aspect-auto"}`}>
+                <Link key={c.id} href={`/cakes/#${c.id}`} className={`group relative overflow-hidden rounded-md ${big ? "col-span-2 md:row-span-2 aspect-[4/3] md:aspect-auto" : lastWide ? "col-span-2 md:col-span-1 aspect-[2/1] md:aspect-auto" : "aspect-square md:aspect-auto"}`}>
                   <div className="photo absolute inset-0 !rounded-none">{first && <CakePhoto cake={first} />}</div>
                   <div className="tile-cap absolute inset-0 flex flex-col justify-end p-4 md:p-5 text-ivory">
                     <span className={`display font-semibold ${big ? "text-[2rem] md:text-[2.6rem]" : "text-[1.3rem] md:text-[1.5rem]"}`}>{c.name}</span>
@@ -192,12 +193,12 @@ export default function Home() {
             <p className="script text-gold-deep text-[2.2rem]">why us</p>
             <h2 className="max-w-[18ch]">Why people order from us</h2>
           </div>
-          <div className="grid gap-y-10 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x divide-gold/40">
+          <div className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-y-10 lg:grid-cols-4 lg:divide-x divide-gold/40">
             {why.map((w) => (
-              <div key={w.title} className="grid gap-3 content-start justify-items-center text-center px-6">
-                <span className="w-16 h-16 rounded-full grid place-items-center bg-wine text-gold-light"><w.icon size={26} aria-hidden /></span>
-                <h3>{w.title}</h3>
-                <p className="text-muted">{w.text}</p>
+              <div key={w.title} className="grid gap-2 sm:gap-3 content-start justify-items-center text-center px-1 sm:px-6">
+                <span className="w-12 h-12 sm:w-16 sm:h-16 rounded-full grid place-items-center bg-wine text-gold-light"><w.icon size={22} aria-hidden /></span>
+                <h3 className="text-[1.2rem] sm:text-[1.5rem]">{w.title}</h3>
+                <p className="text-muted text-[.88rem] sm:text-base">{w.text}</p>
               </div>
             ))}
           </div>
@@ -229,7 +230,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:grid-rows-[220px_220px]">
             {[...mosaic.map((c) => ({ src: c.image!, alt: c.name })), ...extraPhotos.slice(0, 3)].map((p, i) => (
               <a key={p.src} href={instagramUrl} target="_blank" rel="noopener" aria-label={`${p.alt} on Instagram`}
-                className={`group relative overflow-hidden rounded-md ${i === 0 ? "md:row-span-2" : ""} aspect-square md:aspect-auto`}>
+                className={`group relative overflow-hidden rounded-md ${i === 0 ? "col-span-2 md:col-span-1 md:row-span-2 aspect-[4/3]" : "aspect-square"} md:aspect-auto`}>
                 <img src={p.src} alt={p.alt} loading="lazy" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 <span className="absolute inset-0 bg-wine-deep/0 group-hover:bg-wine-deep/45 transition-colors grid place-items-center">
                   <Instagram size={30} className="text-ivory opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden />

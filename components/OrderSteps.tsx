@@ -10,12 +10,12 @@ export const steps = [
 
 export function OrderSteps() {
   return (
-    <ol className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+    <ol className="grid grid-cols-2 gap-x-4 gap-y-7 lg:grid-cols-4">
       {steps.map((s, i) => (
         <li key={s.title} className="grid gap-2 content-start">
-          <span className="display text-[2.6rem] leading-none text-gold">{i + 1}</span>
-          <h3>{s.title}</h3>
-          <p className="text-muted">{s.text}</p>
+          <span className="display text-[2rem] sm:text-[2.6rem] leading-none text-gold">{i + 1}</span>
+          <h3 className="text-[1.15rem] sm:text-[1.5rem]">{s.title}</h3>
+          <p className="text-muted text-[.88rem] sm:text-base">{s.text}</p>
         </li>
       ))}
     </ol>
